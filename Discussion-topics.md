@@ -1,0 +1,5 @@
+- What software do you use for presenting stimuli? Capturing audio? 
+- How variable is home-capture audio quality? 
+- What are additional considerations in experiment design when participants are being run remotely?
+- What are the advantages of asynchronous vs experimenter-supervised remote recording/participation? 
+- What are useful resources and previous papers that have grappled with these issues? 
